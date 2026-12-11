@@ -1,3 +1,9 @@
+---
+layout: default
+title: "How to draw a Chinese fortune stick online"
+description: "A bilingual introduction to online Chinese fortune sticks and how to read the stick number, verse and interpretation."
+---
+
 # How to draw a Chinese fortune stick online | 線上搖籤怎麼玩
 
 In the Chinese fortune-stick tradition, a numbered stick points to a corresponding written verse and interpretation. **太上賽博財神真閣** is a browser-based folk culture experience where visitors can try a digital draw and read the verse that goes with it.

@@ -1,3 +1,9 @@
+---
+layout: default
+title: "English reading aloud: five practice sentences"
+description: "A bilingual worksheet for adult English learners, with five sentences and recording practice."
+---
+
 # English reading aloud: five sentences for asking for clarification
 
 适合能读懂简单句子、正在恢复口语练习的成人学习者。带斜杠的位置可以先停一下，练顺后再整句读。

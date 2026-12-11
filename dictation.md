@@ -1,3 +1,9 @@
+---
+layout: default
+title: "English dictation: a five-word practice sheet"
+description: "A short English dictation exercise with spoken prompts, paper answers and spelling review."
+---
+
 # English dictation: a five-word practice sheet
 
 准备纸和笔。请同伴照着下方的顺序报词，或提前录一段音频，每个词之间停约八秒。做题时先把下方词表遮起来。

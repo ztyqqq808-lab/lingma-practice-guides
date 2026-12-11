@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <style>
+    body{max-width:48rem;margin:0 auto;padding:1.5rem;font:1.1rem/1.6 system-ui,sans-serif;color:#192634;background:#fffdf6}
+    a{color:#095252}h1,h2{line-height:1.2}table{border-collapse:collapse;width:100%}
+    td,th{border:1px solid #c8d2d0;text-align:left;padding:.55rem;vertical-align:top}nav,footer{font-size:.95rem;margin:1rem 0}
+  </style>
+</head>
+<body>
+  <nav aria-label="Practice guides"><a href="{{ '/' | relative_url }}">All guides / 全部指南</a></nav>
+  <main>{{ content }}</main>
+</body>
+</html>

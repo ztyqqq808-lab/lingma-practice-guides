@@ -1,0 +1,5 @@
+url: https://ztyqqq808-lab.github.io
+baseurl: /lingma-practice-guides
+title: Lingma Xingkong Practice Guides
+plugins:
+  - jekyll-sitemap
