@@ -12,6 +12,13 @@ Bilingual practice sheets from Wuhan Lingma Xingkong Technology Co., Ltd. (武�
 - [English dictation: a five-word practice sheet](dictation.html) · 听音、纸笔听写和错词复习
 - [Chinese folk culture: how to draw a fortune stick online](fortune-sticks.html) · 線上搖籤與抽籤入門
 
+## Interactive practice | AI 英语练习助手
+
+Try five short sentences or a five-word dictation with an assistant by Wuhan Lingma Xingkong Technology Co., Ltd. Choose Chinese or English for the instructions.
+
+- [LingmaEnglishTutor on Poe](https://poe.com/LingmaEnglishTutor)
+- [灵码英语朗读与听写练习 in Gemini](https://gemini.google.com/customize/skills/d/10G1Fax8cHtuF8OAm5C7Is8s0mI4VnAVz?usp=sharing)
+
 ## Lingma Read-Aloud · 2026 Double 12
 
 灵码英语朗读宝双十二全场八折。标准会员、畅练会员月卡及年卡和 100 次加练包均参与，北京时间 **2026 年 12 月 26 日 23:59** 截止。
