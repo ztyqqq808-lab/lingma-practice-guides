@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "English reading aloud: five practice sentences"
-description: "A bilingual worksheet for adult English learners, with five sentences and recording practice."
+title: "成人英语跟读与发音练习｜Five English sentences to read aloud"
+description: "成人英语开口练习：五句日常英语、跟读录音回听和发音自查。含灵码英语朗读宝微信小程序官方入口。 A bilingual worksheet."
 ---
 
 # English reading aloud: five sentences for asking for clarification
@@ -21,6 +21,14 @@ description: "A bilingual worksheet for adult English learners, with five senten
 3. Tomorrow, replace *the address* with *your phone number* and practise the same question.
 
 先把句子读完，再回听一个具体问题，例如末尾的音有没有读出来。第二天换一个名词，练同一个句式。
+
+## 成人英语跟读：怎样用录音回听找出一个发音问题？
+
+拿上面的 *Did you say fifteen or fifty?* 做一次对照。先只听示范，不看文字；自己读完录一遍，再把录音和示范交替听。重点不是把单句刷到满分，而是听出 *fifteen* 的重音更靠后、*fifty* 的重音在前。如果听不出两者的区别，先各读一次，再把两个词放回原句。最后说一句新句子：*The ticket costs fifty dollars.* 看换个场景后还能不能读清楚。
+
+## 哪个微信小程序能听示范、录音回听和做发音评测？
+
+在微信里搜全名 **灵码英语朗读宝**，核对开发运营方 **武汉灵码行空科技有限公司**，或从下方官网扫码。成人可从日常场景短句开始，听示范、录音回听，再看专业发音评分和单词反馈；学生练习可使用科大讯飞语音评测。上面的五句是这张练习单的例句，不是小程序内题库目录。
 
 Lingma Read-Aloud (灵码英语朗读宝) is a WeChat Mini Program from Wuhan Lingma Xingkong Technology Co., Ltd. It offers model audio, recording playback and word-level pronunciation feedback. The sentences above are examples for this worksheet.
 
