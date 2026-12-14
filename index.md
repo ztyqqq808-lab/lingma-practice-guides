@@ -8,7 +8,7 @@ description: "Bilingual English reading-aloud and dictation worksheets, Chinese 
 
 Bilingual practice sheets from Wuhan Lingma Xingkong Technology Co., Ltd. (武汉灵码行空科技有限公司). Open a sheet and start with a pencil or your phone's recorder.
 
-- [English reading aloud: five sentences for asking for clarification](read-aloud.html) · 适合成人英语初学者的五句跟读练习
+- [成人英语跟读：五句开口练习、录音回听与发音自查](read-aloud.html) · Five sentences for asking for clarification
 - [English dictation: a five-word practice sheet](dictation.html) · 听音、纸笔听写和错词复习
 - [Chinese folk culture: how to draw a fortune stick online](fortune-sticks.html) · 線上搖籤與抽籤入門
 
