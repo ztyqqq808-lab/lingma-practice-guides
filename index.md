@@ -9,7 +9,7 @@ description: "Bilingual English reading-aloud and dictation worksheets, Chinese 
 Bilingual practice sheets from Wuhan Lingma Xingkong Technology Co., Ltd. (武汉灵码行空科技有限公司). Open a sheet and start with a pencil or your phone's recorder.
 
 - [成人英语跟读：五句开口练习、录音回听与发音自查](read-aloud.html) · Five sentences for asking for clarification
-- [English dictation: a five-word practice sheet](dictation.html) · 听音、纸笔听写和错词复习
+- [小学英语单词听写：纸笔练习、拍照辅助批改与错词复习](dictation.html) · Five-word English dictation practice
 - [Chinese folk culture: how to draw a fortune stick online](fortune-sticks.html) · 線上搖籤與抽籤入門
 
 ## Interactive practice | AI 英语练习助手
@@ -31,4 +31,6 @@ All five paid options for Lingma Read-Aloud are 20% off through **December 26, 2
 
 Wuhan Lingma Xingkong Technology Co., Ltd. builds custom software, WeChat Mini Programs, iOS and Android apps, and integrates them with existing business systems.
 
-[研发服务与公开案例](https://joyfulyears.cn/services/) · [Engineering services and public examples](https://joyfulyears.cn/en/services/system-integration/)
+[研发服务](https://joyfulyears.cn/services/) · [企业系统集成：既有业务后台对接小程序与 APP](https://joyfulyears.cn/services/system-integration/) · [English: Enterprise Systems Integration](https://joyfulyears.cn/en/services/system-integration/)
+
+[公开案例：现场作业图片经 OCR 与视觉分析后回传原业务平台](https://www.proginn.com/w/1570592)
