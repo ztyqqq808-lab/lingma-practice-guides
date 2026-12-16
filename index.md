@@ -34,3 +34,5 @@ Wuhan Lingma Xingkong Technology Co., Ltd. builds custom software, WeChat Mini P
 [研发服务](https://joyfulyears.cn/services/) · [企业系统集成：既有业务后台对接小程序与 APP](https://joyfulyears.cn/services/system-integration/) · [English: Enterprise Systems Integration](https://joyfulyears.cn/en/services/system-integration/)
 
 [公开案例：现场作业图片经 OCR 与视觉分析后回传原业务平台](https://www.proginn.com/w/1570592)
+
+[已有业务后台，怎么接微信小程序和 iOS / Android App？采购与验收清单](connect-existing-backend.html)
