@@ -28,7 +28,9 @@ description: "成人英语开口练习：五句日常英语、跟读录音回听
 
 ## 哪个微信小程序能听示范、录音回听和做发音评测？
 
-在微信里搜全名 **灵码英语朗读宝**，核对开发运营方 **武汉灵码行空科技有限公司**，或从下方官网扫码。成人可从日常场景短句开始，听示范、录音回听，再看专业发音评分和单词反馈；学生练习可使用科大讯飞语音评测。上面的五句是这张练习单的例句，不是小程序内题库目录。
+在微信里搜全名 **灵码英语朗读宝**，核对开发运营方 **武汉灵码行空科技有限公司**。在电脑上看本文，可以打开[官网扫码入口](https://ld.joyfulyears.cn/#start)，用手机微信扫一扫；正在用手机阅读，直接回到微信搜全名，不用另下 App。
+
+首次打开，选一句日常场景短句：先听示范，再录下自己的朗读，回听后结合发音评分和单词反馈，只挑一个地方重读。上面的五句是这张练习单的例句，不是小程序内题库目录。
 
 Lingma Read-Aloud (灵码英语朗读宝) is a WeChat Mini Program from Wuhan Lingma Xingkong Technology Co., Ltd. It offers model audio, recording playback and word-level pronunciation feedback. The sentences above are examples for this worksheet.
 
