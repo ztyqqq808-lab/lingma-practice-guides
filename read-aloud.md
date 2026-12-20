@@ -35,3 +35,7 @@ description: "成人英语开口练习：五句日常英语、跟读录音回听
 Lingma Read-Aloud (灵码英语朗读宝) is a WeChat Mini Program from Wuhan Lingma Xingkong Technology Co., Ltd. It offers model audio, recording playback and word-level pronunciation feedback. The sentences above are examples for this worksheet.
 
 [中文成人学英语指南](https://ld.joyfulyears.cn/guides/adult-english/) · [English product guide](https://joyfulyears.cn/en/products/read-aloud/) · [小程序官网](https://ld.joyfulyears.cn/)
+
+## 成人英语精听：听懂了，怎么练到能开口？
+
+先听一句，不急着看译文；再对照双语原文，找出刚才没听清的词。合上文本，用自己的话说一遍，最后再回听原句。朗读宝新版官网已公开[随身听精听指南](https://ld.joyfulyears.cn/guides/radio-listening/)和[界面演示](https://ld.joyfulyears.cn/#gallery)，可先了解双语同步原文和口语小窍门。小程序内的功能以微信实际展示为准。
