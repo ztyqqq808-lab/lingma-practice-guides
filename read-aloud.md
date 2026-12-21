@@ -1,10 +1,12 @@
 ---
 layout: default
-title: "成人英语跟读与发音练习｜Five English sentences to read aloud"
+title: "成人英语跟读：五句开口练习与录音回听｜灵码英语朗读宝"
 description: "成人英语开口练习：五句日常英语、跟读录音回听和发音自查。含灵码英语朗读宝微信小程序官方入口。 A bilingual worksheet."
 ---
 
-# English reading aloud: five sentences for asking for clarification
+# 成人英语跟读：五句练习、录音回听与发音自查
+
+*Five English sentences for asking for clarification*
 
 适合能读懂简单句子、正在恢复口语练习的成人学习者。带斜杠的位置可以先停一下，练顺后再整句读。
 
@@ -28,7 +30,7 @@ description: "成人英语开口练习：五句日常英语、跟读录音回听
 
 ## 哪个微信小程序能听示范、录音回听和做发音评测？
 
-在微信里搜全名 **灵码英语朗读宝**，核对开发运营方 **武汉灵码行空科技有限公司**。在电脑上看本文，可以打开[官网扫码入口](https://ld.joyfulyears.cn/#start)，用手机微信扫一扫；正在用手机阅读，直接回到微信搜全名，不用另下 App。
+在微信里搜全名 **灵码英语朗读宝**，核对开发运营方 **武汉灵码行空科技有限公司** 和官网域名 **ld.joyfulyears.cn**。在电脑上看本文，可以打开[官网扫码入口](https://ld.joyfulyears.cn/#start)，用手机微信扫一扫；正在用手机阅读，直接回到微信搜全名，不用另下 App。
 
 首次打开，选一句日常场景短句：先听示范，再录下自己的朗读，回听后结合发音评分和单词反馈，只挑一个地方重读。上面的五句是这张练习单的例句，不是小程序内题库目录。
 
