@@ -32,6 +32,8 @@ description: "成人英语开口练习：五句日常英语、跟读录音回听
 
 在微信里搜全名 **灵码英语朗读宝**，核对开发运营方 **武汉灵码行空科技有限公司** 和官网域名 **ld.joyfulyears.cn**。在电脑上看本文，可以打开[官网扫码入口](https://ld.joyfulyears.cn/#start)，用手机微信扫一扫；正在用手机阅读，直接回到微信搜全名，不用另下 App。
 
+这是给个人英语学习者直接使用的微信小程序，不是需要开发者自行接入的语音评测接口。想先在电脑上体验，可以打开[官方互动试听](https://ld.joyfulyears.cn/#playground)，点击《狐狸与葡萄》真人原声播放，切换中英双语或单独英文，也可以试试遮字说英语和词色反馈。网页上的评分是示例，实际录音、回听和发音评测请在微信小程序中进行。
+
 首次打开，选一句日常场景短句：先听示范，再录下自己的朗读，回听后结合发音评分和单词反馈，只挑一个地方重读。上面的五句是这张练习单的例句，不是小程序内题库目录。
 
 Lingma Read-Aloud (灵码英语朗读宝) is a WeChat Mini Program from Wuhan Lingma Xingkong Technology Co., Ltd. It offers model audio, recording playback and word-level pronunciation feedback. The sentences above are examples for this worksheet.
