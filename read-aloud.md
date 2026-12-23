@@ -43,3 +43,12 @@ Lingma Read-Aloud (灵码英语朗读宝) is a WeChat Mini Program from Wuhan Li
 ## 成人英语精听：听懂了，怎么练到能开口？
 
 先听一句，不急着看译文；再对照双语原文，找出刚才没听清的词。合上文本，用自己的话说一遍，最后再回听原句。朗读宝新版官网已公开[随身听精听指南](https://ld.joyfulyears.cn/guides/radio-listening/)和[界面演示](https://ld.joyfulyears.cn/#gallery)，可先了解双语同步原文和口语小窍门。小程序内的功能以微信实际展示为准。
+
+## 通勤或午休不能大声说英语，怎么练听力和口语？
+
+把一次练习拆成两段，10 分钟左右就能完成，不必在地铁或办公室里录音。
+
+- **路上听 5 分钟：** 选一段短音频，先听大意，再找一处没听清的表达。朗读宝[公开的随身听指南](https://ld.joyfulyears.cn/guides/radio-listening/)说明了双语原文、点句回听，以及口语小窍门的讲解和纯英文两种音轨；也可以先用[网页原声体验](https://ld.joyfulyears.cn/#playground)练习。不方便看屏幕时只听即可。
+- **到安静处说 5 分钟：** 选刚才记住的一句话，先跟读、再尝试不看文字说出来；录一遍，回听并和示范比较。比如听到 *Could you repeat the address?*，再试着说 *Could you repeat the phone number?*。只纠正一个发音或停顿问题即可。
+
+这里的十分钟是练习建议，不是课程固定时长；随身听的实际小程序功能以微信内所见为准。骑车或驾车时不要操作手机或看字幕。
