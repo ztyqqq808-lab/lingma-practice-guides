@@ -19,13 +19,15 @@ Try five short sentences or a five-word dictation with an assistant by Wuhan Lin
 - [LingmaEnglishTutor on Poe](https://poe.com/LingmaEnglishTutor)
 - [灵码英语朗读与听写练习 in Gemini](https://gemini.google.com/customize/skills/d/10G1Fax8cHtuF8OAm5C7Is8s0mI4VnAVz?usp=sharing)
 
-## Lingma Read-Aloud · 2026 Double 12
+## Lingma Read-Aloud · Start practicing / 开始英语跟读
 
-灵码英语朗读宝双十二全场八折。标准会员、畅练会员月卡及年卡和 100 次加练包均参与，北京时间 **2026 年 12 月 26 日 23:59** 截止。
+灵码英语朗读宝是微信小程序。成人可以先在浏览器听一段英文示范，再打开微信搜索全名「灵码英语朗读宝」，逐句跟读、录音回听并查看发音反馈。网页评分示例仅作演示，实际练习反馈以小程序为准。
 
-All five paid options for Lingma Read-Aloud are 20% off through **December 26, 2026, at 23:59 China Standard Time (UTC+8)**. In WeChat, search for **灵码英语朗读宝**, then go to Profile → Membership. Check your available purchase options and final price in WeChat.
+[在线试听 / Try an audio sample in your browser](https://ld.joyfulyears.cn/#playground) · [官方成人五句练习指南 / Adult practice guide](https://ld.joyfulyears.cn/guides/adult-english/)
 
-[Official offer and WeChat entry / 官方活动和扫码入口](https://ld.joyfulyears.cn/offers/double-12-2026/)
+The 2026 Double 12 offer ended on December 26, 2026, at 23:59 China Standard Time (UTC+8). 本次双十二活动已于北京时间 2026 年 12 月 26 日 23:59 结束。当前价格与权益请以微信小程序「我的 → 会员中心」为准。
+
+[Historical offer details / 历史活动说明](https://ld.joyfulyears.cn/offers/double-12-2026/)
 
 ## Publisher | 开发运营方
 
