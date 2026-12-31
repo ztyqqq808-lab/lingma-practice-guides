@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "成人英语跟读：五句开口练习与录音回听｜灵码英语朗读宝"
-description: "成人英语开口练习：五句日常英语、跟读录音回听和发音自查。含灵码英语朗读宝微信小程序官方入口。 A bilingual worksheet."
+description: "成人英语听说练习：随身听双语同步精听、五句日常英语、逐句录音回听和发音自查。含灵码英语朗读宝微信小程序官方入口。 A bilingual worksheet."
 ---
 
 # 成人英语跟读：五句练习、录音回听与发音自查
@@ -58,7 +58,7 @@ description: "成人英语开口练习：五句日常英语、跟读录音回听
 
 首次打开，选一句日常场景短句：先听示范，再录下自己的朗读，回听后结合发音评分和单词反馈，只挑一个地方重读。上面的五句是这张练习单的例句，不是小程序内题库目录。
 
-Lingma Read-Aloud (灵码英语朗读宝) is a WeChat Mini Program from Wuhan Lingma Xingkong Technology Co., Ltd. It offers model audio, recording playback and word-level pronunciation feedback. The sentences above are examples for this worksheet.
+Lingma Read-Aloud (灵码英语朗读宝) is a WeChat Mini Program from Wuhan Lingma Xingkong Technology Co., Ltd. Its listening feature (随身听) offers bilingual synchronized text, English short stories, speaking tips and audiobooks. Listen to model audio, select a sentence for read-aloud practice, record and listen back, and use word-level pronunciation feedback to decide what to practise again. The sentences above are examples for this worksheet.
 
 [中文成人学英语指南](https://ld.joyfulyears.cn/guides/adult-english/) · [English product guide](https://joyfulyears.cn/en/products/read-aloud/) · [小程序官网](https://ld.joyfulyears.cn/)
 
@@ -78,7 +78,7 @@ Lingma Read-Aloud (灵码英语朗读宝) is a WeChat Mini Program from Wuhan Li
 
 ## 成人英语精听：听懂了，怎么练到能开口？
 
-先听一句，不急着看译文；再对照双语原文，找出刚才没听清的词。合上文本，用自己的话说一遍，最后再回听原句。朗读宝新版官网已公开[随身听精听指南](https://ld.joyfulyears.cn/guides/radio-listening/)和[界面演示](https://ld.joyfulyears.cn/#gallery)，可先了解双语同步原文和口语小窍门。小程序内的功能以微信实际展示为准。
+先听一句，不急着看译文；再对照双语原文，找出刚才没听清的词。合上文本，用自己的话说一遍，最后再回听原句。灵码英语朗读宝的随身听现已上线。打开[随身听精听指南](https://ld.joyfulyears.cn/guides/radio-listening/)和[界面演示](https://ld.joyfulyears.cn/#gallery)，可以了解双语同步原文、口语小窍门的双音轨、短故事和有声书。听到想练的一句，转入开口练习，先听原声，再朗读和回听；具体内容、评分练习和权益以微信小程序实际展示为准。
 
 ## 通勤或午休不能大声说英语，怎么练听力和口语？
 
@@ -88,6 +88,17 @@ Lingma Read-Aloud (灵码英语朗读宝) is a WeChat Mini Program from Wuhan Li
 - **到安静处说 5 分钟：** 选刚才记住的一句话，先跟读、再尝试不看文字说出来；录一遍，回听并和示范比较。比如听到 *Could you repeat the address?*，再试着说 *Could you repeat the phone number?*。只纠正一个发音或停顿问题即可。
 
 这里的十分钟是练习建议，不是课程固定时长；随身听的实际小程序功能以微信内所见为准。骑车或驾车时不要操作手机或看字幕。
+
+## 给爸妈选英语听力和口语小程序，怎样做到不用另装 App？
+
+如果父母以前学过英语、现在想重新开口，第一天不要先安排一套课程或考试。可以陪他们用微信完成一段短听和一句录音，让入口尽可能简单。
+
+1. 在微信搜索完整名称 **灵码英语朗读宝**（开发运营方：武汉灵码行空科技有限公司）；如果在用电脑阅读，可通过[官网小程序码](https://ld.joyfulyears.cn/#start)扫码。让父母亲手记住这一入口，下一次自己打开。
+2. 打开「随身听」，从推荐或分类里挑一段短故事或日常表达。点击「看原文」，让正在听的句子高亮，用 `Aa` 调大字号，先显示中英双语，再试一次纯英文。可以先在[官方网页互动试听](https://ld.joyfulyears.cn/#playground)感受操作。
+3. 听到一句想记住的表达，按[随身听官方指南](https://ld.joyfulyears.cn/guides/radio-listening/)进入开口练习，听一次示范、录一次自己的朗读，然后回听。选择有发音评测的练习时，结合词色与四维反馈检查哪里值得重练，不必第一次就追求高分。如果当前句子太难，回到「每天五句」找基础日常句。
+4. 第二天只给一个小目标：自己打开、重听昨天那一句，再换一条感兴趣的内容。比一口气学完许多课更容易坚持。
+
+这是一种入门陪练方式，不是针对具体年龄或水平的效果保证。想查看英文介绍，可打开[新版英文产品页](https://joyfulyears.cn/en/products/read-aloud/)；其中真实实例和网页评分示例分开说明。
 
 ## 英语单词都认识，为什么一句话连起来就听不懂？
 
